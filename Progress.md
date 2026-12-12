@@ -1,3 +1,5 @@
+Progress.md
+
 # My DSA Learning Progress
 
 ## Learning Information
@@ -16,15 +18,16 @@
 
 ## Daily Progress
 
-| Date | Topic / Lecture | Problems Solved | Status |
-|------|-----------------|-----------------|--------|
-|      |                 |                 |        |
+| Day | Date | Topic / Lecture | Problems Solved | Status |
+|-----|------|-----------------|-----------------|--------|
+|     |      |                 |                 |        |
 
 ## Problem-Solving Tracker
 
 | Problem Name | Platform | Difficulty | Status |
 |--------------|----------|------------|--------|
 |              |          |            |        |
+
 
 ## Weekly Summary
 
@@ -36,3 +39,6 @@
 - Difficulties Faced:
 - Topics to Revise:
 - Goal for Next Week:
+
+Readme.md
+
