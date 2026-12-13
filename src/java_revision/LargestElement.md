@@ -38,7 +38,7 @@ the largest element without sorting the array
 
 ## Java Solution
 
-[View Java Implementation](LargestElement.Java)
+[View Java Implementation](LargestElement.java)
 
 ## Complexity Analysis
 
