@@ -18,15 +18,15 @@ Progress.md
 
 ## Daily Progress
 
-| Day | Date | Topic / Lecture | Problems Solved | Status |
-|-----|------|-----------------|-----------------|--------|
-|     |      |                 |                 |        |
+| Day   | Date        | Topic / Lecture        | Problems Solved | Status    |
+|-------|-------------|------------------------|-----------------|-----------|
+| Day 1 | 13 Dec 2026 | Java Revision - Arrays | 1 (Guided)      | Completed |
 
 ## Problem-Solving Tracker
 
-| Problem Name | Platform | Difficulty | Status |
-|--------------|----------|------------|--------|
-|              |          |            |        |
+| Problem Name                                                       | Platform      | Difficulty | Status |
+|--------------------------------------------------------------------|---------------|------------|--------|
+| [Largest Element in an Array](src/java_revision/LargestElement.md) | Self Practice | Easy       | Solved |
 
 
 ## Weekly Summary
